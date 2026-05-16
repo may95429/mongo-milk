@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>盛夏特調：芒果牛奶保久乳 | 一頁式限定特賣</title>
+    <style>
+      /* 全域樣式與大字體設定 */
+      :root {
+        --primary-color: #ffb703; /* 芒果黃 */
+        --secondary-color: #fb8500; /* 活力橘 */
+        --bg-light: #fffdf6; /* 乳白偏黃底色 */
+        --text-dark: #333333;
+        --text-muted: #666666;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      }
+
+      body {
+        background-color: var(--bg-light);
+        color: var(--text-dark);
+        line-height: 1.8;
+        font-size: 20px; /* 整體字體放大 */
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* 標題字體加大 */
+      h1 {
+        font-size: 2.5rem;
+        color: #e36414;
+        margin-bottom: 20px;
+        text-align: center;
+        font-weight: bold;
+      }
+      h2 {
+        font-size: 2.2rem;
+        color: #283618;
+        margin-bottom: 30px;
+        text-align: center;
+        font-weight: bold;
+      }
+      h3 {
+        font-size: 1.6rem;
+        color: var(--secondary-color);
+        margin-bottom: 15px;
+        font-weight: bold;
+      }
+      p {
+        margin-bottom: 15px;
+      }
+
+      /* 按鈕樣式 */
+      .btn {
+        display: inline-block;
+        background-color: var(--secondary-color);
+        color: white;
+        padding: 15px 40px;
+        font-size: 1.5rem; /* 按鈕字體加大 */
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 50px;
+        box-shadow: 0 5px 15px rgba(251, 133, 0, 0.4);
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: none;
+      }
+      .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(251, 133, 0, 0.6);
+        background-color: #e07400;
+      }
+
+      /* 1. 首屏 */
+      .hero {
+        background: linear-gradient(135deg, #ffe494 0%, #fffdf6 100%);
+        padding: 100px 0;
+        text-align: center;
+      }
+      .hero-img {
+        max-width: 100%;
+        height: auto;
+        margin: 30px 0;
+        border-radius: 20px;
+        /* 這裡可用實際產品圖代替占位圖 */
+        background: #ffd166;
+        padding: 80px;
+        font-size: 1.8rem;
+        color: #fff;
+        font-weight: bold;
+      }
+      .hero .subtitle {
+        font-size: 1.4rem;
+        color: var(--text-muted);
+        margin-bottom: 40px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* 分隔線 */
+      hr {
+        border: 0;
+        height: 2px;
+        background: #ffe494;
+        margin: 60px 0;
+      }
+
+      /* 2. 痛點共鳴 */
+      .pain-points {
+        padding: 60px 0;
+        background-color: #fff9e6;
+        border-radius: 20px;
+      }
+      .pain-list {
+        list-style: none;
+        max-width: 700px;
+        margin: 0 auto 40px auto;
+      }
+      .pain-list li {
+        position: relative;
+        padding-left: 40px;
+        margin-bottom: 20px;
+        font-size: 1.25rem;
+      }
+      .pain-list li::before {
+        content: "❌";
+        position: absolute;
+        left: 0;
+        top: 0;
+      }
+      .solution-box {
+        text-align: center;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        border: 3px solid var(--primary-color);
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      /* 3. 產品核心優勢表格 */
+      .features {
+        padding: 60px 0;
+      }
+      .feature-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 30px;
+        background: white;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .feature-table th {
+        background-color: var(--primary-color);
+        color: #333;
+        font-size: 1.4rem;
+        padding: 20px;
+        text-align: center;
+      }
+      .feature-table td {
+        padding: 25px;
+        border-bottom: 1px solid #eee;
+        font-size: 1.2rem;
+        vertical-align: top;
+        width: 33.33%;
+      }
+
+      /* 4. 情境引導 */
+      .scenarios {
+        padding: 60px 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+      .grid-item {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        text-align: center;
+        border-top: 5px solid var(--primary-color);
+      }
+
+      /* 5. 評價與安全認證 */
+      .reviews {
+        padding: 60px 0;
+        background-color: #f4f9f4; /* 淡淡的天然綠 */
+        border-radius: 20px;
+      }
+      .review-box {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        margin-bottom: 25px;
+        border-left: 8px solid #2a9d8f;
+      }
+      .stars {
+        color: #ffbc42;
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+      }
+
+      /* 6. 限時促銷與結帳 */
+      .pricing {
+        padding: 80px 0;
+        text-align: center;
+      }
+      .countdown {
+        background: #e63946;
+        color: white;
+        display: inline-block;
+        padding: 10px 30px;
+        border-radius: 10px;
+        font-weight: bold;
+        font-size: 1.4rem;
+        margin-bottom: 30px;
+        animation: blink 1s infinite alternate;
+      }
+      @keyframes blink {
+        from {
+          opacity: 1;
+        }
+        to {
+          opacity: 0.8;
+        }
+      }
+      .price-cards {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        margin-bottom: 50px;
+      }
+      .price-card {
+        background: white;
+        border: 2px solid #ddd;
+        padding: 40px;
+        border-radius: 20px;
+        width: 340px;
+        position: relative;
+      }
+      .price-card.hot {
+        border: 4px solid var(--secondary-color);
+        transform: scale(1.05);
+      }
+      .badge {
+        position: absolute;
+        top: -15px;
+        right: 20px;
+        background: #e63946;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 5px;
+        font-size: 1rem;
+      }
+      .origin-price {
+        text-decoration: line-through;
+        color: #999;
+        font-size: 1.2rem;
+      }
+      .sell-price {
+        color: #e63946;
+        font-size: 2.2rem;
+        font-weight: bold;
+        margin: 15px 0;
+      }
+
+      /* 結帳表單 */
+      .checkout-form {
+        max-width: 600px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        text-align: left;
+      }
+      .form-group {
+        margin-bottom: 25px;
+      }
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        font-size: 1.2rem;
+      }
+      .form-group input,
+      .form-group select {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1rem;
+        border: 2px solid #ccc;
+        border-radius: 8px;
+      }
+
+      /* 7. FAQ */
+      .faq {
+        padding: 60px 0;
+      }
+      .faq-item {
+        margin-bottom: 30px;
+        background: #fff;
+        padding: 25px;
+        border-radius: 12px;
+      }
+      .faq-q {
+        font-weight: bold;
+        color: #e36414;
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+      }
+
+      /* 頁尾 */
+      footer {
+        background-color: #333;
+        color: #fff;
+        text-align: center;
+        padding: 40px 20px;
+        font-size: 1.1rem;
+        margin-top: 60px;
+      }
+
+      /* 固定懸浮購物按鈕 */
+      .floating-cta {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 999;
+      }
+      .floating-cta .btn {
+        padding: 12px 30px;
+        font-size: 1.2rem;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      /* 手機板響應式優化 */
+      @media (max-width: 768px) {
+        body {
+          font-size: 18px;
+        }
+        h1 {
+          font-size: 2rem;
+        }
+        h2 {
+          font-size: 1.8rem;
+        }
+        .feature-table,
+        .feature-table tr,
+        .feature-table th,
+        .feature-table td {
+          display: block;
+          width: 100%;
+        }
+        .feature-table th {
+          padding: 15px;
+        }
+        .feature-table td {
+          border-bottom: 1px solid #eee;
+        }
+        .price-card.hot {
+          transform: none;
+        }
+        .floating-cta {
+          bottom: 15px;
+          right: 15px;
+          left: 15px;
+          text-align: center;
+        }
+        .floating-cta .btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 右下角固定懸浮按鈕 -->
+    <div class="floating-cta">
+      <a href="#checkout" class="btn">🛒 立即搶購免運組</a>
+    </div>
+
+    <!-- 1. 首屏 -->
+    <section class="hero">
+      <div class="container">
+        <h1>每一口，都是盛夏的濃郁！<br />全新芒果牛奶保久乳，香甜登場</h1>
+        <p class="subtitle">
+          100% 在地愛文芒果原汁 ×
+          嚴選優質乳源。無添加防腐劑，常溫好保存，美味隨身帶！
+        </p>
+
+        <!-- 產品主視覺（實際使用時可換成 <img src="圖片網址">） -->
+        <div class="hero-img">
+          【 📸 這裡放置鮮嫩芒果與濃郁牛奶噴濺的產品主視覺圖 】
+        </div>
+
+        <a href="#checkout" class="btn" style="margin-top: 20px"
+          >限時搶購 ｜ 領取免運優惠</a
+        >
+      </div>
+    </section>
+
+    <!-- 2. 痛點共鳴 -->
+    <section class="container">
+      <div class="pain-points">
+        <h2>你是不是也常常遇到這些困擾？</h2>
+        <ul class="pain-list">
+          <li>
+            <strong>想喝芒果牛奶，但芒果好難切？</strong>
+            還要洗果汁機、洗抹布，想到就累。
+          </li>
+          <li>
+            <strong>手搖飲一杯動輒 80 元？</strong>
+            荷包在哭泣，而且甜度熱量高得嚇人。
+          </li>
+          <li>
+            <strong>鮮奶容易過期壞掉？</strong>
+            買了大瓶喝不完，放冰箱幾天就酸了。
+          </li>
+        </ul>
+        <div class="solution-box">
+          <h3>💡 我們的解決方案</h3>
+          <p
+            style="
+              font-size: 1.3rem;
+              margin-bottom: 0;
+              font-weight: bold;
+              color: #283618;
+            "
+          >
+            「現在，隨手開一瓶，2秒享受完美比例！」
+          </p>
+          <p style="margin-top: 10px; margin-bottom: 0">
+            不用切水果、不用洗機器，常溫保存 9
+            個月，隨時隨地都是你的行動手搖飲店。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="container" />
+
+    <!-- 3. 產品核心優勢 -->
+    <section class="container features">
+      <h2>三大黃金比例，打造極致口感</h2>
+      <table class="feature-table">
+        <thead>
+          <tr>
+            <th>🥭 嚴選在地愛文芒果</th>
+            <th>🥛 100% 優質乳源</th>
+            <th>🛡️ 獨家高溫殺菌技術</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              採用台灣在地完熟愛文芒果，果香濃郁，甜中帶微酸，絕非人工香精調配。
+            </td>
+            <td>
+              堅持使用高品質乳源，乳含量高達 50% 以上，口感滑順濃郁，營養滿分。
+            </td>
+            <td>
+              採用先進 UHT
+              超高溫瞬時殺菌與無菌包裝，<strong>無添加防腐劑</strong>也能常溫保存。
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr class="container" />
+
+    <!-- 4. 情境引導 -->
+    <section class="container scenarios">
+      <h2>隨時隨地，想喝就喝</h2>
+      <div class="grid">
+        <div class="grid-item">
+          <h3>🌅 忙碌早晨</h3>
+          <p>拿了就走！搭配三明治，5秒搞定營養早餐。</p>
+        </div>
+        <div class="grid-item">
+          <h3>👩‍💻 午後辦公室</h3>
+          <p>厭世下午茶？來一瓶冰涼芒果牛奶，瞬間充飽電。</p>
+        </div>
+        <div class="grid-item">
+          <h3>🏕️ 戶外露營</h3>
+          <p>免冷藏、好攜帶，跟全家人一起分享最對味。</p>
+        </div>
+        <div class="grid-item">
+          <h3>👶 小孩點心</h3>
+          <p>通過國家食品安全檢驗，媽媽安心，小孩超愛。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 顧客好評與實證 -->
+    <section class="reviews">
+      <div class="container">
+        <h2>喝過都說讚！真實口碑好評</h2>
+
+        <div class="review-box">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>
+            <strong>「這款芒果牛奶真的驚艷！」</strong>
+            喝得到芒果的清香，不會太甜膩，過年囤了三箱！ —
+            <em>烘焙達人 Mini</em>
+          </p>
+        </div>
+
+        <div class="review-box">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>
+            <strong>「出門放包包超方便！」</strong>
+            以前帶小孩出門帶鮮奶很怕壞，這個保久乳常溫就能放，完全是媽媽的救星。
+            — <em>陳媽媽</em>
+          </p>
+        </div>
+
+        <div class="review-box">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>
+            <strong>「比訂手搖飲省錢多了」</strong>
+            冰在公司冰箱，下午嘴饞來一瓶，省下好多飲料錢，而且成分更單純。 —
+            <em>上班族小張</em>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 限時促銷與結帳區 -->
+    <section class="container pricing" id="checkout">
+      <h2>盛夏開賣限定優惠</h2>
+      <div class="countdown">🔥 限時全館免運中 倒數 02:15:45</div>
+
+      <div class="price-cards">
+        <!-- 方案一 -->
+        <div class="price-card">
+          <h3>單箱嚐鮮組 (24入)</h3>
+          <div class="origin-price">原價 $960</div>
+          <div class="sell-price">$720</div>
+          <p>每瓶只要 $30 元，適合初次體驗</p>
+        </div>
+        <!-- 方案二 -->
+        <div class="price-card hot">
+          <div class="badge">爆款熱銷 No.1</div>
+          <h3>雙箱囤貨組 (48入)</h3>
+          <div class="origin-price">原價 $1,920</div>
+          <div class="sell-price" style="color: #fb8500">$1,280</div>
+          <p><strong>最划算！</strong>每瓶低至 $26 元，揪團首選</p>
+        </div>
+      </div>
+
+      <!-- 結帳表單 -->
+      <div class="checkout-form">
+        <h3
+          style="
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+            color: #333;
+          "
+        >
+          ✍️ 快速下單免加入會員
+        </h3>
+        <form
+          action="#"
+          method="POST"
+          onsubmit="
+            alert('感謝您的訂購！(此為網頁範例)');
+            return false;
+          "
+        >
+          <div class="form-group">
+            <label for="package">選擇優惠方案</label>
+            <select id="package" required>
+              <option value="2">雙箱囤貨組 (48入) - $1280 (免運)</option>
+              <option value="1">單箱嚐鮮組 (24入) - $720 (免運)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="name">收件人姓名</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="請輸入完整姓名"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="phone">手機號碼</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="例如：0912345678"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="address">配送地址</label>
+            <input
+              type="text"
+              id="address"
+              placeholder="請輸入完整的收件地址"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="payment">付款方式</label>
+            <select id="payment">
+              <option value="cod">貨到付款</option>
+              <option value="credit">信用卡線上刷卡</option>
+              <option value="linepay">LINE Pay</option>
+            </select>
+          </div>
+          <button
+            type="submit"
+            class="btn"
+            style="width: 100%; border-radius: 8px; margin-top: 10px"
+          >
+            確認送出訂單 ｜ 安全結帳
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 7. 常見問題 (FAQ) -->
+    <section class="container faq">
+      <h2>常見問題 FAQ</h2>
+
+      <div class="faq-item">
+        <div class="faq-q">Q：請問保久乳為什麼可以放常溫？有加防腐劑嗎？</div>
+        <div class="faq-a">
+          A：完全沒有添加防腐劑喔！我們是透過「UHT超高溫瞬間殺菌」搭配「無菌多層複合包裝」，將細菌完全隔離，所以才能在常溫下安全保存
+          9 個月。
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Q：冰過會更好喝嗎？</div>
+        <div class="faq-a">
+          A：是的！常溫飲用香濃滑順，<strong>冷藏後飲用風味更佳</strong>，冰鎮過後的芒果清香與鮮奶口感會更加消暑！
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Q：素食者可以喝嗎？</div>
+        <div class="faq-a">
+          A：本產品含有牛乳成分，屬於「蛋奶素」可食，全素食者（不含奶）則不建議飲用。
+        </div>
+      </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+      <div class="container">
+        <p>芒果珍奶食品股份有限公司 榮譽出品</p>
+        <p>客服專線：0800-123-456 | 服務時間：週一至週五 09:00 - 18:00</p>
+        <p style="font-size: 0.9rem; color: #aaa; margin-top: 10px">
+          食品業者登錄字號：E-123456789-00000-1 | 隱私權政策 | 退換貨說明
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
